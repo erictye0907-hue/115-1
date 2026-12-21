@@ -2,7 +2,7 @@
 Python 期末專題：AI醫療新時代 —— 以 Python 實作乳癌良惡性預測
 資料集：scikit-learn 內建 Breast Cancer Wisconsin (Diagnostic)
 執行：pip install scikit-learn pandas matplotlib
-      python ai_medical_demo.py
+      python ai_medical_python.py
 輸出：results.json、feature_importance.png、roc_curve.png
 """
 import json
